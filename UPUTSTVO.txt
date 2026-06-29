@@ -1,0 +1,17 @@
+====================================================
+  AUDIT BEZBEDNOSTI LOZINKI - UPUTSTVO ZA POKRETANJE
+====================================================
+
+1. Instalirati potreban paket:
+
+   pip install bcrypt/python -m pip install bcrypt/py -m pip install bcrypt
+
+2. Pokrenuti glavni audit:
+
+   python audit_runner.py
+
+3. Pokrenuti testove:
+
+  python -m unittest test_all.py -v
+
+====================================================
